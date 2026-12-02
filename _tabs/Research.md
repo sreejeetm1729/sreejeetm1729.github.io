@@ -616,8 +616,6 @@ We consider a networked reinforcement learning setting in which multiple agents 
   [<strong style="color:#208894;">Theme 4</strong>]
   Byzantine-Robust Federated Representation Learning
 </h2>
-
-<p>
   This direction studies federated policy evaluation when heterogeneous
   clients learn from different environments and an unknown subset of
   participating clients may transmit arbitrary updates. The honest clients
@@ -627,7 +625,6 @@ We consider a networked reinforcement learning setting in which multiple agents 
     learn shared value-function structure while preserving personalization
     and remaining robust to adversarial clients.
   </strong>
-</p>
 
 <figure style="margin:1.4rem 0;">
   <img

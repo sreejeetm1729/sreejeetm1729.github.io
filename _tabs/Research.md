@@ -494,9 +494,7 @@ $$
 \right\}\geq \frac{1}{4}.
 $$
 
-Here \(c>0\) is a universal constant, \(\gamma\) is the discount factor, and \(\bar R\) is the standard deviation of the Gaussian rewards in the construction.
-
-When agents sample asynchronously, the number of visits to each state–action pair also matters. Each agent collects \(T\) samples in total, one state–action pair per step. Under full coverage with minimum stationary visitation probability \(\lambda_{\min}\in(0,1/2]\), every estimator faces an instance on which
+Here \(c>0\) is a universal constant, \(\gamma\) is the discount factor, and \(\bar R\) is the standard deviation of the Gaussian rewards in the construction. Under asynchronous sampling, each agent collects \(T\) observations in total, one state–action pair per step. We consider full coverage, where every pair has stationary visitation probability at least \(\lambda_{\min}\in(0,1/2]\). Under the same Byzantine corruption model, for every estimator \(\widehat Q_T\) we construct two distinct instances \((\mathcal M_1,\mu_b)\) and \((\mathcal M_2,\mu_b)\) with a common behavior policy \(\mu_b\). For a universal constant \(c>0\), these two instances satisfy
 
 $$
 \max_{j\in\{1,2\}}

@@ -8,8 +8,8 @@
   noblank: true # open link in current tab
 
 #- type: rss
-  icon: "fas fa-rss"
-  noblank: true
+#icon: "fas fa-rss"
+#noblank: true
 
 - type: google-scholar
   icon: "fas fa-graduation-cap"

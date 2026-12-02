@@ -633,8 +633,6 @@ We consider a networked reinforcement learning setting in which multiple agents 
     style="display:block; width:100%; height:auto; border:0; box-shadow:none;"
     loading="lazy">
 </figure>
-
-<p>
   We model the honest clients’ value functions through a common
   low-dimensional representation and client-specific heads: \(V_i^\star=\Phi_\star\theta_i^\star,i\in\mathcal H,\) where \(\mathcal H\) denotes the set of honest clients. The shared representation \(\Phi_\star\) captures common structure,
   while each local head \(\theta_i^\star\) selects a distinct value
@@ -647,7 +645,7 @@ We consider a networked reinforcement learning setting in which multiple agents 
   shared representation, and orthonormalizes it using QR decomposition.
   The personalized heads remain local, while the updated representation
   is shared across clients. 
-  </p>
+
   <p>The central theoretical insight is that
   <strong style="color:#0bb9c5;">
     honest-client update heterogeneity decreases as the shared

@@ -474,7 +474,7 @@ The third direction of my research focuses on robust federated reinforcement lea
   \;\le\;
   \widetilde{\mathcal O}\!\left(\frac{1}{\sqrt{MT}}\right)
   \;+\;
-  \widetilde{\mathcal O}\!\left(\frac{\sqrt{\color{#fca5a5}{\varepsilon}}}{\sqrt{T}}\right).
+  \widetilde{\mathcal O}\!\left(\frac{\color{#fca5a5}{\varepsilon}}{\sqrt{T}}\right).
   \end{equation}
   Here, <span style="color:;"><strong>\(M\)</strong></span> denotes the number of agents and drives the collaborative speedup, improving the clean statistical error from the single-agent rate \(1/\sqrt{\color{}{T}}\) to \(1/\sqrt{MT}\). The term involving <span style="color:#fca5a5;"><strong>\(\varepsilon\)</strong></span> captures the price of adversarial corruption; importantly, for any fixed corruption level, this term still decays with the number of samples <span style="color:;"><strong>\(T\)</strong></span>, showing a vanishing corruption effect as learning progresses. Apart from that, these guarantees require only a constant number of communication rounds \(\widetilde{O}(1)\), making the method particularly appealing in federated learning settings where communication is often the dominant bottleneck.
 </p>

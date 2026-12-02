@@ -487,7 +487,7 @@ limit. We complement these guarantees with information-theoretic lower bounds th
 </div>
   <div class="pub-links">
     [<a class="link-summary" href="javascript:void(0);" onclick="togglePubSummary('tsp-summary')">Abstract</a>]
-    [<a class="link-poster" href="https://example.com">Summary</a>]
+    [<a class="link-poster" href="{{ '/assets/research/one-page-abstracts/AVRDQ-Summary.pdf' | relative_url }}">Summary</a>]
     [<a class="link-paper" href="https://www.example.com">Paper</a>]
   </div>
 </div>

@@ -478,6 +478,29 @@ The third direction of my research focuses on robust federated reinforcement lea
   \end{equation}
   Here, <span style="color:;"><strong>\(M\)</strong></span> denotes the number of agents and drives the collaborative speedup, improving the clean statistical error from the single-agent rate \(1/\sqrt{\color{}{T}}\) to \(1/\sqrt{MT}\). The term involving <span style="color:#fca5a5;"><strong>\(\varepsilon\)</strong></span> captures the price of adversarial corruption; importantly, for any fixed corruption level, this term still decays with the number of samples <span style="color:;"><strong>\(T\)</strong></span>, showing a vanishing corruption effect as learning progresses. Apart from that, these guarantees require only a constant number of communication rounds \(\widetilde{O}(1)\), making the method particularly appealing in federated learning settings where communication is often the dominant bottleneck.
 </p>
+In our follow-up work, we quantify the unavoidable cost of Byzantine corruption. Under synchronous generative sampling, each agent collects $$T$$ samples per state–action pair. If each agent is independently Byzantine with probability $$\color{#fca5a5}{\varepsilon}$$, then for every estimator $$\widehat Q_T$$ there is an instance on which
+
+$$
+\mathbb{P}\!\left(
+  \|\widehat Q_T-Q^\star\|_\infty
+  \geq \frac{c\,{\color{#fca5a5}{\varepsilon}}\,\bar R}
+  {(1-\gamma)\sqrt{T}}
+\right)\geq \frac14.
+$$
+
+Here $$c>0$$ is a universal constant, $$\gamma$$ is the discount factor, and $$\bar R$$ is the standard deviation of the Gaussian rewards in the construction.
+
+When agents sample asynchronously, the number of visits to each state–action pair also matters. Each agent collects $$T$$ samples in total, one state–action pair per step. Under full coverage with minimum stationary visitation probability $$\lambda_{\min}\in(0,1/2]$$, every estimator faces an instance on which
+
+$$
+\mathbb{P}\!\left(
+  \|\widehat Q_T-Q^\star\|_\infty
+  \geq \frac{c\,{\color{#fca5a5}{\varepsilon}}\,\bar R}
+  {(1-\gamma)\sqrt{\lambda_{\min}T}}
+\right)\geq \frac14.
+$$
+
+The additional factor $$1/\sqrt{\lambda_{\min}}$$ arises because the two MDPs in the construction differ only in the reward distribution at a pair each agent visits $$\lambda_{\min}T$$ times on average. Both bounds are independent of the number of agents and hold even if the server receives every agent’s raw reports.
 </div>
 
 

@@ -488,9 +488,9 @@ $$
 \right)\geq \frac14.
 $$
 
-Here $$c>0$$ is a universal constant, \(\gamma\) is the discount factor, and \(\bar R\) is the standard deviation of the Gaussian rewards in the construction.
+Here \(c>0\) is a universal constant, \(\gamma\) is the discount factor, and \(\bar R\) is the standard deviation of the Gaussian rewards in the construction.
 
-When agents sample asynchronously, the number of visits to each state–action pair also matters. Each agent collects $$T$$ samples in total, one state–action pair per step. Under full coverage with minimum stationary visitation probability \(\lambda_{\min}\in(0,1/2]\), every estimator faces an instance on which
+When agents sample asynchronously, the number of visits to each state–action pair also matters. Each agent collects \(T\) samples in total, one state–action pair per step. Under full coverage with minimum stationary visitation probability \(\lambda_{\min}\in(0,1/2]\), every estimator faces an instance on which
 
 $$
 \mathbb{P}\!\left(

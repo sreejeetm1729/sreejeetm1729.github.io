@@ -712,7 +712,7 @@ instances near a threshold \(\epsilon_\star\).
       <strong>Host:</strong><a href="https://ece.ncsu.edu/research/mlai/"
      target="_blank" rel="noopener noreferrer"
      style="color:#0891b2; text-decoration:none;">
-   Machine Learning and AI Faculty,
+   Machine Learning and AI Faculty
   </a>, ECE Department, North Carolina State University.
     </div>
   </div>

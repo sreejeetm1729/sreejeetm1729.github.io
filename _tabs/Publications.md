@@ -709,7 +709,11 @@ instances near a threshold \(\epsilon_\star\).
       </span>
     </div>
     <div style="margin-left: 2.5rem;">
-      <strong>Host:</strong> ECE Department and Control Faculty, North Carolina State University.
+      <strong>Host:</strong><a href="https://ece.ncsu.edu/research/mlai/"
+     target="_blank" rel="noopener noreferrer"
+     style="color:#0891b2; text-decoration:none;">
+   Machine Learning and AI Faculty
+  </a>, North Carolina State University.
     </div>
   </div>
 

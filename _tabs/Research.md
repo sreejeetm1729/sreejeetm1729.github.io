@@ -302,7 +302,6 @@ The sequence of results gradually moves from idealized sampling models toward re
 
 </div>
    The first term captures the clean statistical error under Markovian sampling: it decays as \(1/T\), with the mixing time \(\bar{\tau}_{\mathrm{mix}}\) and noise level \(\sigma^2\) governing the effective difficulty of estimation. The second term is the corruption-induced bias, scaling linearly with the adversarial contamination level \(\varepsilon\). We complement this upper bound with a minimax lower bound showing that such an additive corruption-induced term is unavoidable, thereby establishing that robust TD learning achieves the optimal robustness profile up to problem-dependent constants and logarithmic factors.
-</p>
   <p style="font-size:16px; line-height:1.75; text-align:justify;">
  \begin{equation}
 \inf_{\hat{V}_T} \sup_{V \in \mathcal{M}(\epsilon, \rho, \mathcal{Q})} \mathbb{P}\left( \Vert \hat{V}_T - V \Vert_2 \geq \frac{\tilde{c} \rho \sqrt{\varepsilon}}{(1-\gamma)}\right) \geq \frac{1}{2}.

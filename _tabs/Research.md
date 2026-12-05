@@ -686,7 +686,7 @@ We consider a networked reinforcement learning setting in which multiple agents 
   The full bound separates initialization, stochastic estimation,
   and the additional cost of robust aggregation. When no clients are
   adversarial, its stochastic contribution scales as
-  \(\widetilde{\mathcal O}(\sigma_g^2/|\mathcal H|\sqrt T)\),
+  \(\widetilde{\mathcal O}(\sigma_g^2|\mathcal H|^{-1}T^{-1/2})\),
   recovering a linear collaboration speedup in the number of honest
   clients. Together, these results explain how personalization and
   robust collaboration can support accurate policy evaluation across

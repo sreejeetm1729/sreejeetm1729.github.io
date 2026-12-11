@@ -638,6 +638,10 @@ I develop provably robust finite-sample guarantees for reinforcement learning (R
   <a href="{{ '/assets/pdf/Target-Academia-Resume-v18112026.pdf' | relative_url }}" target="_blank">
     <i class="fas fa-file-pdf"></i> Download CV
   </a>
+
+  <a href="{{ '/assets/pdf/Research Statement-v10-11122026.pdf' | relative_url }}" target="_blank">
+    <i class="fas fa-file-pdf"></i> Research Statement
+  </a>
 </div>
 
 <div class="cv-chip-row">
